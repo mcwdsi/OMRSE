@@ -12,4 +12,4 @@
 
 4. **For updates to relationships:** Provide details of the current axioms, why you think they are wrong or not sufficient, and what exactly should be added or removed.
 
-On behalf of the The Ontology of Medically Related Social Entities editorial team, Thanks!
+On behalf of the The Ontology for Modeling and Representation of Social Entities editorial team, Thanks!
