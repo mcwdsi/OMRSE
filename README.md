@@ -55,7 +55,7 @@ Dowland SC, Hogan WR. Using Ontologies to Enhance Data on Intimate Partner Viole
 
 Hicks A, Hanna J, Welch D, Brochhausen M, Hogan WR. The ontology of medically related social entities: recent developments. Journal of Biomedical Semantics. 2016 Dec;7(1):1-4. Link: https://jbiomedsem.biomedcentral.com/articles/10.1186/s13326-016-0087-8
 
-Ceusters W, Hogan WR. An ontological analysis of diagnostic assertions in electronic healthcare records. Homo. 2015;1:2. Link: http://icbo2015.fc.ul.pt/regular2.pdf
+Ceusters W, Hogan WR. An ontological analysis of diagnostic assertions in electronic healthcare records. In: Proceedings of the International Conference on Biomedical Ontology. 2015. Link: https://ceur-ws.org/Vol-1515/regular2.pdf
 
 Hogan WR, Garimalla S, Tariq SA. Representing the Reality Underlying Demographic Data. InICBO 2011 Jul 26. Link: http://ceur-ws.org/Vol-833/paper20.pdf
 
