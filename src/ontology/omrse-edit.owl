@@ -356,6 +356,7 @@ Declaration(Class(obo:OMRSE_00000309))
 Declaration(Class(obo:OMRSE_00000310))
 Declaration(Class(obo:OMRSE_00000311))
 Declaration(Class(obo:OMRSE_00000312))
+Declaration(Class(obo:OMRSE_00000313))
 Declaration(Class(obo:OMRSE_00000500))
 Declaration(Class(obo:OMRSE_00000501))
 Declaration(Class(obo:OMRSE_00000502))
@@ -496,6 +497,7 @@ Declaration(DataProperty(obo:OMRSE_00000137))
 Declaration(NamedIndividual(<https://orcid.org/0000-0001-6378-1703>))
 Declaration(NamedIndividual(<https://orcid.org/0000-0002-9881-1017>))
 Declaration(NamedIndividual(<https://orcid.org/0000-0003-1834-3856>))
+Declaration(NamedIndividual(<https://orcid.org/0009-0008-5544-3905>))
 Declaration(AnnotationProperty(obo:IAO_0000111))
 Declaration(AnnotationProperty(obo:IAO_0000112))
 Declaration(AnnotationProperty(obo:IAO_0000115))
@@ -3453,9 +3455,20 @@ AnnotationAssertion(obo:IAO_0000233 obo:OMRSE_00000312 <https://github.com/mcwds
 AnnotationAssertion(dcterms:contributor obo:OMRSE_00000312 <https://orcid.org/0000-0001-6378-1703>)
 AnnotationAssertion(dcterms:contributor obo:OMRSE_00000312 <https://orcid.org/0000-0002-9881-1017>)
 AnnotationAssertion(dcterms:created obo:OMRSE_00000312 "2026-11-13T17:14:16Z"^^xsd:dateTime)
-AnnotationAssertion(dcterms:creator obo:OMRSE_00000312 "renuka")
+AnnotationAssertion(dcterms:creator obo:OMRSE_00000312 <https://orcid.org/0009-0008-5544-3905>)
 AnnotationAssertion(rdfs:label obo:OMRSE_00000312 "psychiatrist role"@en)
 SubClassOf(obo:OMRSE_00000312 obo:OMRSE_00000013)
+
+# Class: obo:OMRSE_00000313 (vascular surgeon role)
+
+AnnotationAssertion(obo:IAO_0000115 obo:OMRSE_00000313 "A surgeon role that, if realized, is realized by its bearer performing surgery on the structures of the arterial, venous and lymphatic systems, excluding vessels of the brain and the heart."@en)
+AnnotationAssertion(obo:IAO_0000233 obo:OMRSE_00000313 <https://github.com/mcwdsi/OMRSE/issues/352>)
+AnnotationAssertion(dcterms:contributor obo:OMRSE_00000313 <https://orcid.org/0000-0001-6378-1703>)
+AnnotationAssertion(dcterms:contributor obo:OMRSE_00000313 <https://orcid.org/0000-0002-9881-1017>)
+AnnotationAssertion(dcterms:created obo:OMRSE_00000313 "2026-11-20T16:12:40Z"^^xsd:dateTime)
+AnnotationAssertion(dcterms:creator obo:OMRSE_00000313 <https://orcid.org/0009-0008-5544-3905>)
+AnnotationAssertion(rdfs:label obo:OMRSE_00000313 "vascular surgeon role"@en)
+SubClassOf(obo:OMRSE_00000313 obo:OMRSE_00000139)
 
 # Class: obo:OMRSE_00000500 (job role data item)
 
@@ -4471,6 +4484,13 @@ ClassAssertion(obo:NCBITaxon_9606 <https://orcid.org/0000-0003-1834-3856>)
 # Individual: <https://orcid.org/0000-0003-1909-9269> (S. Clint Dowland)
 
 ClassAssertion(obo:NCBITaxon_9606 <https://orcid.org/0000-0003-1909-9269>)
+
+# Individual: <https://orcid.org/0009-0008-5544-3905> (Renuka Vepachedu)
+
+AnnotationAssertion(dcterms:created <https://orcid.org/0009-0008-5544-3905> "2026-11-29T20:56:34Z"^^xsd:dateTime)
+AnnotationAssertion(dcterms:creator <https://orcid.org/0009-0008-5544-3905> <https://orcid.org/0000-0002-9881-1017>)
+AnnotationAssertion(rdfs:label <https://orcid.org/0009-0008-5544-3905> "Renuka Vepachedu"@en)
+ClassAssertion(obo:NCBITaxon_9606 <https://orcid.org/0009-0008-5544-3905>)
 
 
 AnnotationAssertion(owl:deprecated obo:OMIABIS_0000060 "true"^^xsd:boolean)
