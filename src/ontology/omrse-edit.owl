@@ -55,7 +55,7 @@ Annotation(dcterms:creator <https://orcid.org/0000-0003-1834-3856>)
 Annotation(dcterms:description "The Ontology for Modeling and Representation of Social Entities (OMRSE) is an OBO Foundry ontology that represents the various entities that arise from human social interactions, such as social acts, social roles, social groups, and organizations."@en)
 Annotation(dcterms:license "https://creativecommons.org/licenses/by/4.0/")
 Annotation(dcterms:title "Ontology for Modeling and Representation of Social Entities"@en)
-Annotation(rdfs:comment "This ontology grew out of efforts to represent the reality underlying the demographic information required by the US federal government's \"meaningful use\" criteria for electronic medical records and a presentation by Dr. William Hogan at the Electronic Health Record of the Future conference in Buffalo, NY http://ontology.buffalo.edu/EHR/Demographics_Hogan_Buffalo_2010_09_22.ppt"@en)
+Annotation(rdfs:comment "This ontology grew out of efforts to represent the reality underlying the demographic information required by the US federal government's \"meaningful use\" criteria for electronic medical records and a presentation by Dr. William Hogan at the Electronic Health Record of the Future conference in Buffalo, NY https://doi.org/10.5281/zenodo.24379097"@en)
 
 Declaration(Class(obo:IAO_0020022))
 Declaration(Class(obo:IAO_0021003))
