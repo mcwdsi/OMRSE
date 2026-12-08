@@ -357,6 +357,7 @@ Declaration(Class(obo:OMRSE_00000310))
 Declaration(Class(obo:OMRSE_00000311))
 Declaration(Class(obo:OMRSE_00000312))
 Declaration(Class(obo:OMRSE_00000313))
+Declaration(Class(obo:OMRSE_00000314))
 Declaration(Class(obo:OMRSE_00000500))
 Declaration(Class(obo:OMRSE_00000501))
 Declaration(Class(obo:OMRSE_00000502))
@@ -3468,6 +3469,17 @@ AnnotationAssertion(dcterms:created obo:OMRSE_00000313 "2026-11-20T16:12:40Z"^^x
 AnnotationAssertion(dcterms:creator obo:OMRSE_00000313 "renuka")
 AnnotationAssertion(rdfs:label obo:OMRSE_00000313 "vascular surgeon role"@en)
 SubClassOf(obo:OMRSE_00000313 obo:OMRSE_00000139)
+
+# Class: obo:OMRSE_00000314 (internal medicine physician role)
+
+AnnotationAssertion(obo:IAO_0000115 obo:OMRSE_00000314 "A physician role that, if realized, is realized by its bearer providing care to adults in the office or hospital setting with primary responsibility (among physicians) for coordinating the patient's overall care and well being, including prevention of disease and other conditions (injury)."@en)
+AnnotationAssertion(obo:IAO_0000233 obo:OMRSE_00000314 <https://github.com/mcwdsi/OMRSE/issues/349>)
+AnnotationAssertion(dcterms:contributor obo:OMRSE_00000314 <https://orcid.org/0000-0001-6378-1703>)
+AnnotationAssertion(dcterms:contributor obo:OMRSE_00000314 <https://orcid.org/0000-0002-9881-1017>)
+AnnotationAssertion(dcterms:created obo:OMRSE_00000314 "2026-12-08T14:36:38Z"^^xsd:dateTime)
+AnnotationAssertion(dcterms:creator obo:OMRSE_00000314 "renuka")
+AnnotationAssertion(rdfs:label obo:OMRSE_00000314 "internal medicine physician role"@en)
+SubClassOf(obo:OMRSE_00000314 obo:OMRSE_00000013)
 
 # Class: obo:OMRSE_00000500 (job role data item)
 
