@@ -3480,7 +3480,7 @@ AnnotationAssertion(obo:IAO_0000233 obo:OMRSE_00000314 <https://github.com/mcwds
 AnnotationAssertion(dcterms:contributor obo:OMRSE_00000314 <https://orcid.org/0000-0001-6378-1703>)
 AnnotationAssertion(dcterms:contributor obo:OMRSE_00000314 <https://orcid.org/0000-0002-9881-1017>)
 AnnotationAssertion(dcterms:created obo:OMRSE_00000314 "2026-12-08T14:36:38Z"^^xsd:dateTime)
-AnnotationAssertion(dcterms:creator obo:OMRSE_00000314 "renuka")
+AnnotationAssertion(dcterms:creator obo:OMRSE_00000314 <https://orcid.org/0009-0008-5544-3905>)
 AnnotationAssertion(rdfs:label obo:OMRSE_00000314 "internal medicine physician role"@en)
 SubClassOf(obo:OMRSE_00000314 obo:OMRSE_00000013)
 
@@ -3491,7 +3491,7 @@ AnnotationAssertion(obo:IAO_0000233 obo:OMRSE_00000315 <https://github.com/mcwds
 AnnotationAssertion(dcterms:contributor obo:OMRSE_00000315 <https://orcid.org/0000-0001-6378-1703>)
 AnnotationAssertion(dcterms:contributor obo:OMRSE_00000315 <https://orcid.org/0000-0002-9881-1017>)
 AnnotationAssertion(dcterms:created obo:OMRSE_00000315 "2026-12-08T15:34:40Z"^^xsd:dateTime)
-AnnotationAssertion(dcterms:creator obo:OMRSE_00000315 "renuka")
+AnnotationAssertion(dcterms:creator obo:OMRSE_00000315 <https://orcid.org/0009-0008-5544-3905>)
 AnnotationAssertion(rdfs:label obo:OMRSE_00000315 "rheumatologist role"@en)
 SubClassOf(obo:OMRSE_00000315 obo:OMRSE_00000314)
 
@@ -3502,7 +3502,7 @@ AnnotationAssertion(obo:IAO_0000233 obo:OMRSE_00000316 <https://github.com/mcwds
 AnnotationAssertion(dcterms:contributor obo:OMRSE_00000316 <https://orcid.org/0000-0001-6378-1703>)
 AnnotationAssertion(dcterms:contributor obo:OMRSE_00000316 <https://orcid.org/0000-0002-9881-1017>)
 AnnotationAssertion(dcterms:created obo:OMRSE_00000316 "2026-12-08T15:41:29Z"^^xsd:dateTime)
-AnnotationAssertion(dcterms:creator obo:OMRSE_00000316 "renuka")
+AnnotationAssertion(dcterms:creator obo:OMRSE_00000316 <https://orcid.org/0009-0008-5544-3905>)
 AnnotationAssertion(rdfs:label obo:OMRSE_00000316 "endocrinologist role"@en)
 SubClassOf(obo:OMRSE_00000316 obo:OMRSE_00000314)
 
