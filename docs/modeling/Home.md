@@ -2,6 +2,8 @@
 
 Read an [overview](OMRSE-Overview.md) of the OMRSE ontology
 
+OMRSE began with a [presentation](https://doi.org/10.5281/zenodo.24379096) delivered to "The Electronic Health Record of the Future" meeting held in Buffalo, NY on September 22, 2010.
+
 ## Specific modeling decisions:
  -  [Healthcare facilities](Typology-of-Health-Care-Facilities.md)
  -  [Hospital discharge & discharge status](Modeling-Discharge-and-Discharge-Status.md)
