@@ -500,7 +500,6 @@ Declaration(DataProperty(obo:OMRSE_00000137))
 Declaration(NamedIndividual(<https://orcid.org/0000-0001-6378-1703>))
 Declaration(NamedIndividual(<https://orcid.org/0000-0002-9881-1017>))
 Declaration(NamedIndividual(<https://orcid.org/0000-0003-1834-3856>))
-Declaration(NamedIndividual(<https://orcid.org/0009-0008-5544-3905>))
 Declaration(AnnotationProperty(obo:IAO_0000111))
 Declaration(AnnotationProperty(obo:IAO_0000112))
 Declaration(AnnotationProperty(obo:IAO_0000115))
@@ -3458,7 +3457,7 @@ AnnotationAssertion(obo:IAO_0000233 obo:OMRSE_00000312 <https://github.com/mcwds
 AnnotationAssertion(dcterms:contributor obo:OMRSE_00000312 <https://orcid.org/0000-0001-6378-1703>)
 AnnotationAssertion(dcterms:contributor obo:OMRSE_00000312 <https://orcid.org/0000-0002-9881-1017>)
 AnnotationAssertion(dcterms:created obo:OMRSE_00000312 "2026-11-13T17:14:16Z"^^xsd:dateTime)
-AnnotationAssertion(dcterms:creator obo:OMRSE_00000312 <https://orcid.org/0009-0008-5544-3905>)
+AnnotationAssertion(dcterms:creator obo:OMRSE_00000312 "renuka")
 AnnotationAssertion(rdfs:label obo:OMRSE_00000312 "psychiatrist role"@en)
 SubClassOf(obo:OMRSE_00000312 obo:OMRSE_00000013)
 
@@ -3469,7 +3468,7 @@ AnnotationAssertion(obo:IAO_0000233 obo:OMRSE_00000313 <https://github.com/mcwds
 AnnotationAssertion(dcterms:contributor obo:OMRSE_00000313 <https://orcid.org/0000-0001-6378-1703>)
 AnnotationAssertion(dcterms:contributor obo:OMRSE_00000313 <https://orcid.org/0000-0002-9881-1017>)
 AnnotationAssertion(dcterms:created obo:OMRSE_00000313 "2026-11-20T16:12:40Z"^^xsd:dateTime)
-AnnotationAssertion(dcterms:creator obo:OMRSE_00000313 <https://orcid.org/0009-0008-5544-3905>)
+AnnotationAssertion(dcterms:creator obo:OMRSE_00000313 "renuka")
 AnnotationAssertion(rdfs:label obo:OMRSE_00000313 "vascular surgeon role"@en)
 SubClassOf(obo:OMRSE_00000313 obo:OMRSE_00000139)
 
@@ -3480,7 +3479,7 @@ AnnotationAssertion(obo:IAO_0000233 obo:OMRSE_00000314 <https://github.com/mcwds
 AnnotationAssertion(dcterms:contributor obo:OMRSE_00000314 <https://orcid.org/0000-0001-6378-1703>)
 AnnotationAssertion(dcterms:contributor obo:OMRSE_00000314 <https://orcid.org/0000-0002-9881-1017>)
 AnnotationAssertion(dcterms:created obo:OMRSE_00000314 "2026-12-08T14:36:38Z"^^xsd:dateTime)
-AnnotationAssertion(dcterms:creator obo:OMRSE_00000314 <https://orcid.org/0009-0008-5544-3905>)
+AnnotationAssertion(dcterms:creator obo:OMRSE_00000314 "renuka")
 AnnotationAssertion(rdfs:label obo:OMRSE_00000314 "internal medicine physician role"@en)
 SubClassOf(obo:OMRSE_00000314 obo:OMRSE_00000013)
 
@@ -3491,7 +3490,7 @@ AnnotationAssertion(obo:IAO_0000233 obo:OMRSE_00000315 <https://github.com/mcwds
 AnnotationAssertion(dcterms:contributor obo:OMRSE_00000315 <https://orcid.org/0000-0001-6378-1703>)
 AnnotationAssertion(dcterms:contributor obo:OMRSE_00000315 <https://orcid.org/0000-0002-9881-1017>)
 AnnotationAssertion(dcterms:created obo:OMRSE_00000315 "2026-12-08T15:34:40Z"^^xsd:dateTime)
-AnnotationAssertion(dcterms:creator obo:OMRSE_00000315 <https://orcid.org/0009-0008-5544-3905>)
+AnnotationAssertion(dcterms:creator obo:OMRSE_00000315 "renuka")
 AnnotationAssertion(rdfs:label obo:OMRSE_00000315 "rheumatologist role"@en)
 SubClassOf(obo:OMRSE_00000315 obo:OMRSE_00000314)
 
@@ -3502,7 +3501,7 @@ AnnotationAssertion(obo:IAO_0000233 obo:OMRSE_00000316 <https://github.com/mcwds
 AnnotationAssertion(dcterms:contributor obo:OMRSE_00000316 <https://orcid.org/0000-0001-6378-1703>)
 AnnotationAssertion(dcterms:contributor obo:OMRSE_00000316 <https://orcid.org/0000-0002-9881-1017>)
 AnnotationAssertion(dcterms:created obo:OMRSE_00000316 "2026-12-08T15:41:29Z"^^xsd:dateTime)
-AnnotationAssertion(dcterms:creator obo:OMRSE_00000316 <https://orcid.org/0009-0008-5544-3905>)
+AnnotationAssertion(dcterms:creator obo:OMRSE_00000316 "renuka")
 AnnotationAssertion(rdfs:label obo:OMRSE_00000316 "endocrinologist role"@en)
 SubClassOf(obo:OMRSE_00000316 obo:OMRSE_00000314)
 
@@ -4520,13 +4519,6 @@ ClassAssertion(obo:NCBITaxon_9606 <https://orcid.org/0000-0003-1834-3856>)
 # Individual: <https://orcid.org/0000-0003-1909-9269> (S. Clint Dowland)
 
 ClassAssertion(obo:NCBITaxon_9606 <https://orcid.org/0000-0003-1909-9269>)
-
-# Individual: <https://orcid.org/0009-0008-5544-3905> (Renuka Vepachedu)
-
-AnnotationAssertion(dcterms:created <https://orcid.org/0009-0008-5544-3905> "2026-12-09T13:54:47Z"^^xsd:dateTime)
-AnnotationAssertion(dcterms:creator <https://orcid.org/0009-0008-5544-3905> <https://orcid.org/0000-0002-9881-1017>)
-AnnotationAssertion(rdfs:label <https://orcid.org/0009-0008-5544-3905> "Renuka Vepachedu"@en)
-ClassAssertion(obo:NCBITaxon_9606 <https://orcid.org/0009-0008-5544-3905>)
 
 
 AnnotationAssertion(owl:deprecated obo:OMIABIS_0000060 "true"^^xsd:boolean)
