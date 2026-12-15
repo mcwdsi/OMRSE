@@ -360,7 +360,6 @@ Declaration(Class(obo:OMRSE_00000313))
 Declaration(Class(obo:OMRSE_00000314))
 Declaration(Class(obo:OMRSE_00000315))
 Declaration(Class(obo:OMRSE_00000316))
-Declaration(Class(obo:OMRSE_00000317))
 Declaration(Class(obo:OMRSE_00000318))
 Declaration(Class(obo:OMRSE_00000319))
 Declaration(Class(obo:OMRSE_00000320))
@@ -3510,13 +3509,6 @@ AnnotationAssertion(dcterms:created obo:OMRSE_00000316 "2026-12-08T15:41:29Z"^^x
 AnnotationAssertion(dcterms:creator obo:OMRSE_00000316 <https://orcid.org/0009-0008-5544-3905>)
 AnnotationAssertion(rdfs:label obo:OMRSE_00000316 "endocrinologist role"@en)
 SubClassOf(obo:OMRSE_00000316 obo:OMRSE_00000314)
-
-# Class: obo:OMRSE_00000317 (general surgeon role)
-
-AnnotationAssertion(dcterms:created obo:OMRSE_00000317 "2026-12-14T21:05:39Z"^^xsd:dateTime)
-AnnotationAssertion(dcterms:creator obo:OMRSE_00000317 "renuka")
-AnnotationAssertion(rdfs:label obo:OMRSE_00000317 "general surgeon role"@en)
-SubClassOf(obo:OMRSE_00000317 obo:OMRSE_00000139)
 
 # Class: obo:OMRSE_00000318 (neurologist role)
 
