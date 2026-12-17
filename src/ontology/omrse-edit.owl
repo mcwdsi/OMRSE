@@ -4314,6 +4314,7 @@ AnnotationAssertion(dcterms:contributor obo:OOSTT_00000195 <https://orcid.org/00
 AnnotationAssertion(dcterms:contributor obo:OOSTT_00000195 <https://orcid.org/0000-0002-9881-1017>)
 AnnotationAssertion(dcterms:contributor obo:OOSTT_00000195 <https://orcid.org/0000-0003-1909-9269>)
 AnnotationAssertion(dcterms:creator obo:OOSTT_00000195 <https://orcid.org/0000-0003-1834-3856>)
+AnnotationAssertion(rdfs:comment obo:OOSTT_00000195 "In the US, this is the alimentary tract, abdomen and its contents; breast, skin, and soft tissue; head and neck; vascular system, excluding the heart and cranial vasculature; management of trauma; and complete care of patients within an ED, ICU, or trauma/burn units (https://www.facs.org/for-medical-professionals/education/programs/so-you-want-to-be-a-surgeon/section-iii-surgical-specialties/general-surgery/)."@en)
 AnnotationAssertion(rdfs:isDefinedBy obo:OOSTT_00000195 obo:omrse.owl)
 AnnotationAssertion(rdfs:label obo:OOSTT_00000195 "general surgeon role"@en)
 SubClassOf(obo:OOSTT_00000195 obo:OMRSE_00000139)
