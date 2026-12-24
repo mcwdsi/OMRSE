@@ -2,7 +2,6 @@ id: omrse
 title: "The Ontology for Modeling and Representation of Social Entities"
 github_org: mcwdsi 
 repo: OMRSE
-report_fail_on: None
 export_formats:
   - owl
   - obo
