@@ -504,6 +504,7 @@ Declaration(DataProperty(obo:OMRSE_00000137))
 Declaration(NamedIndividual(<https://orcid.org/0000-0001-6378-1703>))
 Declaration(NamedIndividual(<https://orcid.org/0000-0002-9881-1017>))
 Declaration(NamedIndividual(<https://orcid.org/0000-0003-1834-3856>))
+Declaration(NamedIndividual(<https://orcid.org/0000-0003-1909-9269>))
 Declaration(NamedIndividual(<https://orcid.org/0009-0008-5544-3905>))
 Declaration(AnnotationProperty(obo:IAO_0000111))
 Declaration(AnnotationProperty(obo:IAO_0000112))
@@ -744,6 +745,14 @@ DataPropertyRange(obo:OMRSE_00000137 xsd:string)
 ############################
 #   Classes
 ############################
+
+# Class: <http://humanbehaviourchange.org/ontology/BCIO_010025> (teaching professional)
+
+SubClassOf(<http://humanbehaviourchange.org/ontology/BCIO_010025> obo:OMRSE_00000077)
+
+# Class: <http://humanbehaviourchange.org/ontology/BCIO_010084> (student or trainee role)
+
+SubClassOf(<http://humanbehaviourchange.org/ontology/BCIO_010084> obo:OMRSE_00002072)
 
 # Class: obo:APOLLO_SV_00000032 (count)
 
@@ -3099,16 +3108,16 @@ AnnotationAssertion(oboInOwl:hasExactSynonym obo:OMRSE_00000277 "subjective repr
 AnnotationAssertion(rdfs:label obo:OMRSE_00000277 "self representation"@en)
 SubClassOf(obo:OMRSE_00000277 obo:MF_0000031)
 
-# Class: obo:OMRSE_00000278 (social identity)
+# Class: obo:OMRSE_00000278 (identity representation)
 
-AnnotationAssertion(obo:IAO_0000115 obo:OMRSE_00000278 "A self representation of themselves by a person or group."@en)
+AnnotationAssertion(obo:IAO_0000115 obo:OMRSE_00000278 "A cognitive representation of themselves by a person or group."@en)
 AnnotationAssertion(obo:IAO_0000117 obo:OMRSE_00000278 "Matthew Diller"@en)
 AnnotationAssertion(zdc:contributor obo:OMRSE_00000278 "S. Clint Dowland"@en)
 AnnotationAssertion(zdc:contributor obo:OMRSE_00000278 "William R. Hogan"@en)
 AnnotationAssertion(oboInOwl:hasBroadSynonym obo:OMRSE_00000278 "identity"@en)
 AnnotationAssertion(rdfs:comment obo:OMRSE_00000278 "Definition updated to AddictO defintion."@en)
-AnnotationAssertion(rdfs:label obo:OMRSE_00000278 "social identity"@en)
-SubClassOf(obo:OMRSE_00000278 obo:OMRSE_00000277)
+AnnotationAssertion(rdfs:label obo:OMRSE_00000278 "identity representation"@en)
+SubClassOf(obo:OMRSE_00000278 obo:MF_0000031)
 SubClassOf(obo:OMRSE_00000278 ObjectSomeValuesFrom(obo:RO_0000059 ObjectIntersectionOf(obo:BFO_0000031 ObjectIntersectionOf(ObjectSomeValuesFrom(obo:IAO_0000136 obo:NCBITaxon_9606) ObjectSomeValuesFrom(obo:IAO_0000136 obo:OMRSE_00000267)))))
 
 # Class: obo:OMRSE_00000279 (racial identity)
