@@ -9,6 +9,7 @@ export_formats:
 release_artefacts: 
   - base
   - full
+orcidio_support: true
 import_group:
   annotation_properties:
     - rdfs:label
@@ -95,7 +96,8 @@ import_group:
       module_type: custom 
       mirror_from: http://humanbehaviourchange.org/ontology/bcio.owl
       base_iris:
-        - http://humanbehaviourchange.org/ontology/BCIO_      
+        - http://humanbehaviourchange.org/ontology/BCIO_
+    - id: orcidio
 components:
   products:
     #- filename: education/omrse-education.owl
