@@ -1,0 +1,141 @@
+Prefix(:=<http://purl.obolibrary.org/obo/omrse/imports/orcidio_import.owl#>)
+Prefix(obo:=<http://purl.obolibrary.org/obo/>)
+Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
+Prefix(rdf:=<http://www.w3.org/1999/02/22-rdf-syntax-ns#>)
+Prefix(xml:=<http://www.w3.org/XML/1998/namespace>)
+Prefix(xsd:=<http://www.w3.org/2001/XMLSchema#>)
+Prefix(zdc:=<http://purl.org/dc/elements/1.1/>)
+Prefix(rdfa:=<http://www.w3.org/ns/rdfa#>)
+Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
+Prefix(dcterms:=<http://purl.org/dc/terms/>)
+Prefix(oboInOwl:=<http://www.geneontology.org/formats/oboInOwl#>)
+
+
+Ontology(<http://purl.obolibrary.org/obo/omrse/imports/orcidio_import.owl>
+<http://purl.obolibrary.org/obo/omrse/releases/2027-01-01/imports/orcidio_import.owl>
+Annotation(owl:versionInfo "2027-01-01")
+
+Declaration(Class(obo:NCBITaxon_9606))
+Declaration(NamedIndividual(<https://orcid.org/0000-0001-6378-1703>))
+Declaration(NamedIndividual(<https://orcid.org/0000-0001-6595-0902>))
+Declaration(NamedIndividual(<https://orcid.org/0000-0001-9189-9661>))
+Declaration(NamedIndividual(<https://orcid.org/0000-0001-9625-1899>))
+Declaration(NamedIndividual(<https://orcid.org/0000-0002-1118-1738>))
+Declaration(NamedIndividual(<https://orcid.org/0000-0002-1604-3078>))
+Declaration(NamedIndividual(<https://orcid.org/0000-0002-1795-5570>))
+Declaration(NamedIndividual(<https://orcid.org/0000-0002-2238-5429>))
+Declaration(NamedIndividual(<https://orcid.org/0000-0002-5714-991X>))
+Declaration(NamedIndividual(<https://orcid.org/0000-0002-8391-7353>))
+Declaration(NamedIndividual(<https://orcid.org/0000-0002-8844-9165>))
+Declaration(NamedIndividual(<https://orcid.org/0000-0002-9881-1017>))
+Declaration(NamedIndividual(<https://orcid.org/0000-0003-1384-116X>))
+Declaration(NamedIndividual(<https://orcid.org/0000-0003-1834-3856>))
+Declaration(NamedIndividual(<https://orcid.org/0000-0003-1909-9269>))
+Declaration(NamedIndividual(<https://orcid.org/0000-0003-4585-0888>))
+Declaration(AnnotationProperty(dcterms:description))
+Declaration(AnnotationProperty(dcterms:source))
+
+
+
+############################
+#   Named Individuals
+############################
+
+# Individual: <https://orcid.org/0000-0001-6378-1703> (Matthew A Diller)
+
+AnnotationAssertion(Annotation(dcterms:source <http://www.wikidata.org/entity/Q87063274>) dcterms:description <https://orcid.org/0000-0001-6378-1703> "researcher")
+AnnotationAssertion(Annotation(dcterms:source <http://www.wikidata.org/entity/Q87063274>) rdfs:label <https://orcid.org/0000-0001-6378-1703> "Matthew A Diller")
+ClassAssertion(obo:NCBITaxon_9606 <https://orcid.org/0000-0001-6378-1703>)
+
+# Individual: <https://orcid.org/0000-0001-6595-0902> (John Judkins)
+
+AnnotationAssertion(Annotation(dcterms:source <http://www.wikidata.org/entity/Q123250330>) dcterms:description <https://orcid.org/0000-0001-6595-0902> "Researcher ORCID=0000-0001-6595-0902")
+AnnotationAssertion(Annotation(dcterms:source <http://www.wikidata.org/entity/Q123250330>) rdfs:label <https://orcid.org/0000-0001-6595-0902> "John Judkins")
+ClassAssertion(obo:NCBITaxon_9606 <https://orcid.org/0000-0001-6595-0902>)
+
+# Individual: <https://orcid.org/0000-0001-9189-9661> (Yongqun He)
+
+AnnotationAssertion(Annotation(dcterms:source <http://www.wikidata.org/entity/Q30512667>) dcterms:description <https://orcid.org/0000-0001-9189-9661> "researcher")
+AnnotationAssertion(Annotation(dcterms:source <http://www.wikidata.org/entity/Q30512667>) rdfs:label <https://orcid.org/0000-0001-9189-9661> "Yongqun He")
+ClassAssertion(obo:NCBITaxon_9606 <https://orcid.org/0000-0001-9189-9661>)
+
+# Individual: <https://orcid.org/0000-0001-9625-1899> (William D Duncan)
+
+AnnotationAssertion(Annotation(dcterms:source <http://www.wikidata.org/entity/Q89881908>) dcterms:description <https://orcid.org/0000-0001-9625-1899> "researcher")
+AnnotationAssertion(Annotation(dcterms:source <http://www.wikidata.org/entity/Q89881908>) rdfs:label <https://orcid.org/0000-0001-9625-1899> "William D Duncan")
+ClassAssertion(obo:NCBITaxon_9606 <https://orcid.org/0000-0001-9625-1899>)
+
+# Individual: <https://orcid.org/0000-0002-1118-1738> (John Beverley)
+
+AnnotationAssertion(Annotation(dcterms:source <http://www.wikidata.org/entity/Q89391600>) dcterms:description <https://orcid.org/0000-0002-1118-1738> "researcher")
+AnnotationAssertion(Annotation(dcterms:source <http://www.wikidata.org/entity/Q89391600>) rdfs:label <https://orcid.org/0000-0002-1118-1738> "John Beverley")
+ClassAssertion(obo:NCBITaxon_9606 <https://orcid.org/0000-0002-1118-1738>)
+
+# Individual: <https://orcid.org/0000-0002-1604-3078> (Alan Ruttenberg)
+
+AnnotationAssertion(Annotation(dcterms:source <http://www.wikidata.org/entity/Q30508557>) dcterms:description <https://orcid.org/0000-0002-1604-3078> "researcher")
+AnnotationAssertion(Annotation(dcterms:source <http://www.wikidata.org/entity/Q30508557>) rdfs:label <https://orcid.org/0000-0002-1604-3078> "Alan Ruttenberg")
+ClassAssertion(obo:NCBITaxon_9606 <https://orcid.org/0000-0002-1604-3078>)
+
+# Individual: <https://orcid.org/0000-0002-1795-5570> (Amanda Hicks)
+
+AnnotationAssertion(Annotation(dcterms:source <http://www.wikidata.org/entity/Q110848989>) dcterms:description <https://orcid.org/0000-0002-1795-5570> "Researcher ORCID = 0000-0002-1795-5570")
+AnnotationAssertion(Annotation(dcterms:source <http://www.wikidata.org/entity/Q110848989>) rdfs:label <https://orcid.org/0000-0002-1795-5570> "Amanda Hicks")
+ClassAssertion(obo:NCBITaxon_9606 <https://orcid.org/0000-0002-1795-5570>)
+
+# Individual: <https://orcid.org/0000-0002-2238-5429> (Jiang Bian)
+
+AnnotationAssertion(Annotation(dcterms:source <http://www.wikidata.org/entity/Q47158432>) dcterms:description <https://orcid.org/0000-0002-2238-5429> "researcher (ORCID 0000-0002-2238-5429)")
+AnnotationAssertion(Annotation(dcterms:source <http://www.wikidata.org/entity/Q47158432>) rdfs:label <https://orcid.org/0000-0002-2238-5429> "Jiang Bian")
+ClassAssertion(obo:NCBITaxon_9606 <https://orcid.org/0000-0002-2238-5429>)
+
+# Individual: <https://orcid.org/0000-0002-5714-991X> (Christian J Stoeckert)
+
+AnnotationAssertion(Annotation(dcterms:source <http://www.wikidata.org/entity/Q67220657>) dcterms:description <https://orcid.org/0000-0002-5714-991X> "researcher")
+AnnotationAssertion(Annotation(dcterms:source <http://www.wikidata.org/entity/Q67220657>) rdfs:label <https://orcid.org/0000-0002-5714-991X> "Christian J Stoeckert")
+ClassAssertion(obo:NCBITaxon_9606 <https://orcid.org/0000-0002-5714-991X>)
+
+# Individual: <https://orcid.org/0000-0002-8391-7353> (Jobst Landgrebe)
+
+AnnotationAssertion(Annotation(dcterms:source <http://www.wikidata.org/entity/Q117066033>) dcterms:description <https://orcid.org/0000-0002-8391-7353> "scientist")
+AnnotationAssertion(Annotation(dcterms:source <http://www.wikidata.org/entity/Q117066033>) rdfs:label <https://orcid.org/0000-0002-8391-7353> "Jobst Landgrebe")
+ClassAssertion(obo:NCBITaxon_9606 <https://orcid.org/0000-0002-8391-7353>)
+
+# Individual: <https://orcid.org/0000-0002-8844-9165> (Damion M Dooley)
+
+AnnotationAssertion(Annotation(dcterms:source <http://www.wikidata.org/entity/Q91868864>) dcterms:description <https://orcid.org/0000-0002-8844-9165> "researcher")
+AnnotationAssertion(Annotation(dcterms:source <http://www.wikidata.org/entity/Q91868864>) rdfs:label <https://orcid.org/0000-0002-8844-9165> "Damion M Dooley")
+ClassAssertion(obo:NCBITaxon_9606 <https://orcid.org/0000-0002-8844-9165>)
+
+# Individual: <https://orcid.org/0000-0002-9881-1017> (William Hogan)
+
+AnnotationAssertion(Annotation(dcterms:source <http://www.wikidata.org/entity/Q56590169>) dcterms:description <https://orcid.org/0000-0002-9881-1017> "researcher (ORCID 0000-0002-9881-1017)")
+AnnotationAssertion(Annotation(dcterms:source <http://www.wikidata.org/entity/Q56590169>) rdfs:label <https://orcid.org/0000-0002-9881-1017> "William Hogan")
+ClassAssertion(obo:NCBITaxon_9606 <https://orcid.org/0000-0002-9881-1017>)
+
+# Individual: <https://orcid.org/0000-0003-1384-116X> (Barry Smith)
+
+AnnotationAssertion(Annotation(dcterms:source <http://www.wikidata.org/entity/Q809101>) dcterms:description <https://orcid.org/0000-0003-1384-116X> "British ontologist (1952-)")
+AnnotationAssertion(Annotation(dcterms:source <http://www.wikidata.org/entity/Q809101>) rdfs:label <https://orcid.org/0000-0003-1384-116X> "Barry Smith")
+ClassAssertion(obo:NCBITaxon_9606 <https://orcid.org/0000-0003-1384-116X>)
+
+# Individual: <https://orcid.org/0000-0003-1834-3856> (Mathias Brochhausen)
+
+AnnotationAssertion(Annotation(dcterms:source <http://www.wikidata.org/entity/Q57161944>) dcterms:description <https://orcid.org/0000-0003-1834-3856> "researcher")
+AnnotationAssertion(Annotation(dcterms:source <http://www.wikidata.org/entity/Q57161944>) rdfs:label <https://orcid.org/0000-0003-1834-3856> "Mathias Brochhausen")
+ClassAssertion(obo:NCBITaxon_9606 <https://orcid.org/0000-0003-1834-3856>)
+
+# Individual: <https://orcid.org/0000-0003-1909-9269> (S. Clint Dowland)
+
+AnnotationAssertion(Annotation(dcterms:source <http://www.wikidata.org/entity/Q123250399>) dcterms:description <https://orcid.org/0000-0003-1909-9269> "Researcher ORCID=0000-0003-1909-9269")
+AnnotationAssertion(Annotation(dcterms:source <http://www.wikidata.org/entity/Q123250399>) rdfs:label <https://orcid.org/0000-0003-1909-9269> "S. Clint Dowland")
+ClassAssertion(obo:NCBITaxon_9606 <https://orcid.org/0000-0003-1909-9269>)
+
+# Individual: <https://orcid.org/0000-0003-4585-0888> (Hansi Zhang)
+
+AnnotationAssertion(Annotation(dcterms:source <http://www.wikidata.org/entity/Q59769688>) dcterms:description <https://orcid.org/0000-0003-4585-0888> "researcher ORCID ID = 0000-0003-4585-0888")
+AnnotationAssertion(Annotation(dcterms:source <http://www.wikidata.org/entity/Q59769688>) rdfs:label <https://orcid.org/0000-0003-4585-0888> "Hansi Zhang")
+ClassAssertion(obo:NCBITaxon_9606 <https://orcid.org/0000-0003-4585-0888>)
+
+
+)

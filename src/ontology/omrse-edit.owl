@@ -30,8 +30,12 @@ Import(<http://purl.obolibrary.org/obo/omrse/imports/occo_import.owl>)
 Import(<http://purl.obolibrary.org/obo/omrse/imports/ogms_import.owl>)
 Import(<http://purl.obolibrary.org/obo/omrse/imports/omo_import.owl>)
 Import(<http://purl.obolibrary.org/obo/omrse/imports/oostt_import.owl>)
+Import(<http://purl.obolibrary.org/obo/omrse/imports/orcidio_import.owl>)
 Import(<http://purl.obolibrary.org/obo/omrse/imports/pco_import.owl>)
 Import(<http://purl.obolibrary.org/obo/omrse/imports/ro_import.owl>)
+Annotation(zdc:contributor "Daniel Welch"@en)
+Annotation(zdc:contributor "Sam Smith"@en)
+Annotation(zdc:contributor "Selja Seppälä"@en)
 Annotation(dcterms:contributor <https://openalex.org/authors/A5036158305>)
 Annotation(dcterms:contributor <https://orcid.org/0000-0001-6378-1703>)
 Annotation(dcterms:contributor <https://orcid.org/0000-0001-6595-0902>)
@@ -42,9 +46,6 @@ Annotation(dcterms:contributor <https://orcid.org/0000-0002-1118-1738>)
 Annotation(dcterms:contributor <https://orcid.org/0000-0002-5714-991X>)
 Annotation(dcterms:contributor <https://orcid.org/0000-0003-1384-116X>)
 Annotation(dcterms:contributor <https://orcid.org/0000-0003-1909-9269>)
-Annotation(zdc:contributor "Daniel Welch"@en)
-Annotation(zdc:contributor "Sam Smith"@en)
-Annotation(zdc:contributor "Selja Seppälä"@en)
 Annotation(dcterms:creator <https://orcid.org/0000-0002-1795-5570>)
 Annotation(dcterms:creator <https://orcid.org/0000-0002-9881-1017>)
 Annotation(dcterms:creator <https://orcid.org/0000-0003-1834-3856>)
@@ -507,7 +508,6 @@ Declaration(ObjectProperty(obo:RO_0002351))
 Declaration(ObjectProperty(oboInOwl:ObsoleteProperty))
 Declaration(DataProperty(obo:OMRSE_00000136))
 Declaration(DataProperty(obo:OMRSE_00000137))
-Declaration(NamedIndividual(obo:OMRSE_00000332))
 Declaration(NamedIndividual(<https://openalex.org/authors/A5036158305>))
 Declaration(NamedIndividual(<https://orcid.org/0000-0001-6378-1703>))
 Declaration(NamedIndividual(<https://orcid.org/0000-0001-6595-0902>))
@@ -527,6 +527,7 @@ Declaration(NamedIndividual(<https://orcid.org/0000-0002-9881-1017>))
 Declaration(NamedIndividual(<https://orcid.org/0000-0003-1384-116X>))
 Declaration(NamedIndividual(<https://orcid.org/0000-0003-1834-3856>))
 Declaration(NamedIndividual(<https://orcid.org/0000-0003-1909-9269>))
+Declaration(NamedIndividual(<https://orcid.org/0000-0003-4585-0888>))
 Declaration(NamedIndividual(<https://orcid.org/0009-0008-5544-3905>))
 Declaration(AnnotationProperty(obo:IAO_0000111))
 Declaration(AnnotationProperty(obo:IAO_0000112))
@@ -3192,13 +3193,13 @@ SubClassOf(obo:OMRSE_00000283 obo:OMRSE_00002045)
 
 AnnotationAssertion(obo:IAO_0000115 obo:OMRSE_00000284 "A disposition that, if realized, is realized when the bearer intends to, and does, exercise abilities and skills in pursuit of obtaining or maintaining an job role."@en)
 AnnotationAssertion(obo:IAO_0000117 obo:OMRSE_00000284 "Matthew Diller"@en)
+AnnotationAssertion(zdc:contributor obo:OMRSE_00000284 "Sam Smith"@en)
 AnnotationAssertion(dcterms:contributor obo:OMRSE_00000284 <https://orcid.org/0000-0001-6595-0902>)
 AnnotationAssertion(dcterms:contributor obo:OMRSE_00000284 <https://orcid.org/0000-0001-9189-9661>)
 AnnotationAssertion(dcterms:contributor obo:OMRSE_00000284 <https://orcid.org/0000-0001-9625-1899>)
 AnnotationAssertion(dcterms:contributor obo:OMRSE_00000284 <https://orcid.org/0000-0002-1118-1738>)
-AnnotationAssertion(dcterms:contributor obo:OMRSE_00000284 <https://orcid.org/0000-0002-9881-1017>)
 AnnotationAssertion(dcterms:contributor obo:OMRSE_00000284 <https://orcid.org/0000-0002-8844-9165>)
-AnnotationAssertion(zdc:contributor obo:OMRSE_00000284 "Sam Smith"@en)
+AnnotationAssertion(dcterms:contributor obo:OMRSE_00000284 <https://orcid.org/0000-0002-9881-1017>)
 AnnotationAssertion(rdfs:label obo:OMRSE_00000284 "occupation disposition"@en)
 SubClassOf(obo:OMRSE_00000284 obo:BFO_0000016)
 
@@ -3207,14 +3208,14 @@ SubClassOf(obo:OMRSE_00000284 obo:BFO_0000016)
 AnnotationAssertion(obo:IAO_0000115 obo:OMRSE_00000285 "A process in which an occupation holder participates that realizes either an occupation disposition or job role."@en)
 AnnotationAssertion(obo:IAO_0000117 obo:OMRSE_00000285 "Matthew Diller"@en)
 AnnotationAssertion(obo:IAO_0000118 obo:OMRSE_00000285 "occupation process"@en)
+AnnotationAssertion(zdc:contributor obo:OMRSE_00000285 "Eric Merrell"@en)
+AnnotationAssertion(zdc:contributor obo:OMRSE_00000285 "Sam Smith"@en)
 AnnotationAssertion(dcterms:contributor obo:OMRSE_00000285 <https://orcid.org/0000-0001-6595-0902>)
 AnnotationAssertion(dcterms:contributor obo:OMRSE_00000285 <https://orcid.org/0000-0001-9189-9661>)
 AnnotationAssertion(dcterms:contributor obo:OMRSE_00000285 <https://orcid.org/0000-0001-9625-1899>)
 AnnotationAssertion(dcterms:contributor obo:OMRSE_00000285 <https://orcid.org/0000-0002-1118-1738>)
-AnnotationAssertion(dcterms:contributor obo:OMRSE_00000285 <https://orcid.org/0000-0002-9881-1017>)
 AnnotationAssertion(dcterms:contributor obo:OMRSE_00000285 <https://orcid.org/0000-0002-8844-9165>)
-AnnotationAssertion(zdc:contributor obo:OMRSE_00000285 "Eric Merrell"@en)
-AnnotationAssertion(zdc:contributor obo:OMRSE_00000285 "Sam Smith"@en)
+AnnotationAssertion(dcterms:contributor obo:OMRSE_00000285 <https://orcid.org/0000-0002-9881-1017>)
 AnnotationAssertion(rdfs:label obo:OMRSE_00000285 "occupation activity"@en)
 SubClassOf(obo:OMRSE_00000285 obo:BFO_0000015)
 
@@ -3408,11 +3409,11 @@ SubClassOf(obo:OMRSE_00000305 obo:OMRSE_00000304)
 
 AnnotationAssertion(obo:IAO_0000115 obo:OMRSE_00000306 "A socio-economic data item about a household's cumulative living standard represented in a categorical datum. The wealth index is calculated using data on a household's ownership of selected assets, such as televisions and bicycles; materials used for housing construction; and types of water access and sanitation facilities."@en)
 AnnotationAssertion(obo:IAO_0000117 obo:OMRSE_00000306 "William R. Hogan"@en)
+AnnotationAssertion(zdc:contributor obo:OMRSE_00000306 "David Roos"@en)
+AnnotationAssertion(zdc:contributor obo:OMRSE_00000306 "Grant Dorsey"@en)
 AnnotationAssertion(dcterms:contributor obo:OMRSE_00000306 <https://orcid.org/0000-0001-6378-1703>)
 AnnotationAssertion(dcterms:contributor obo:OMRSE_00000306 <https://orcid.org/0000-0002-1118-1738>)
 AnnotationAssertion(dcterms:contributor obo:OMRSE_00000306 <https://orcid.org/0000-0002-5714-991X>)
-AnnotationAssertion(zdc:contributor obo:OMRSE_00000306 "David Roos"@en)
-AnnotationAssertion(zdc:contributor obo:OMRSE_00000306 "Grant Dorsey"@en)
 AnnotationAssertion(dcterms:creator obo:OMRSE_00000306 <https://orcid.org/0000-0002-9881-1017>)
 AnnotationAssertion(oboInOwl:hasDbXref obo:OMRSE_00000306 obo:EUPATH_0000143)
 AnnotationAssertion(rdfs:comment obo:OMRSE_00000306 "Per agreement with VEUPathDB team, OMRSE is taking ownership of this class and cross-referencing back to EUPATH IRIs."@en)
@@ -4161,9 +4162,9 @@ AnnotationAssertion(obo:IAO_0000115 obo:OMRSE_00002058 "A disposition borne by a
 AnnotationAssertion(obo:IAO_0000117 obo:OMRSE_00002058 "William R. Hogan"@en)
 AnnotationAssertion(obo:IAO_0000118 obo:OMRSE_00002058 "human literacy"@en)
 AnnotationAssertion(obo:IAO_0000118 obo:OMRSE_00002058 "linguistic literacy"@en)
-AnnotationAssertion(dcterms:contributor obo:OMRSE_00002058 <https://orcid.org/0000-0002-2238-5429>)
 AnnotationAssertion(zdc:contributor obo:OMRSE_00002058 "Xi Yang"@en)
 AnnotationAssertion(zdc:contributor obo:OMRSE_00002058 "Yonghui Wu"@en)
+AnnotationAssertion(dcterms:contributor obo:OMRSE_00002058 <https://orcid.org/0000-0002-2238-5429>)
 AnnotationAssertion(rdfs:comment obo:OMRSE_00002058 "Other dispositions that it can and likely does have as dispositional parts include cultural competencies, interpersonal competencies, competencies for navigating a society's systems of laws, claims, obligations, deontic declarations, and norms of financial and other economic exchange."@en)
 AnnotationAssertion(rdfs:comment obo:OMRSE_00002058 "The realization of this disposition by definition realizes the bearer's linguistic competence that is a dispositional part of this disposition.  The realization of the linguistic competence would be an occurrent part of the realization of this disposition (and not a temporal part)."@en)
 AnnotationAssertion(rdfs:comment obo:OMRSE_00002058 "Whereas linguistic competence may be afforded to non-human agents, literacy is nearly always considered in the context of human beings."@en)
@@ -4677,31 +4678,12 @@ SubClassOf(obo:PCO_0000020 obo:OMRSE_00000022)
 #   Named Individuals
 ############################
 
-# Individual: obo:OMRSE_00000332 (Hansi Zhang)
-
-AnnotationAssertion(dcterms:created obo:OMRSE_00000332 "2026-12-30T19:53:25Z"^^xsd:dateTime)
-AnnotationAssertion(dcterms:creator obo:OMRSE_00000332 <https://orcid.org/0000-0002-9881-1017>)
-AnnotationAssertion(rdfs:label obo:OMRSE_00000332 "Hansi Zhang"@en)
-ClassAssertion(obo:NCBITaxon_9606 obo:OMRSE_00000332)
-
 # Individual: <https://openalex.org/authors/A5036158305> (Katrina Donovan Tracy)
 
 AnnotationAssertion(dcterms:created <https://openalex.org/authors/A5036158305> "2026-12-30T20:40:50Z"^^xsd:dateTime)
 AnnotationAssertion(dcterms:creator <https://openalex.org/authors/A5036158305> <https://orcid.org/0000-0002-9881-1017>)
 AnnotationAssertion(rdfs:label <https://openalex.org/authors/A5036158305> "Katrina Donovan Tracy"@en)
 ClassAssertion(obo:NCBITaxon_9606 <https://openalex.org/authors/A5036158305>)
-
-# Individual: <https://orcid.org/0000-0001-6378-1703> (Matthew Diller)
-
-AnnotationAssertion(rdfs:label <https://orcid.org/0000-0001-6378-1703> "Matthew Diller"@en)
-ClassAssertion(obo:NCBITaxon_9606 <https://orcid.org/0000-0001-6378-1703>)
-
-# Individual: <https://orcid.org/0000-0001-6595-0902> (John W. Judkins)
-
-AnnotationAssertion(dcterms:created <https://orcid.org/0000-0001-6595-0902> "2026-12-30T20:19:01Z"^^xsd:dateTime)
-AnnotationAssertion(dcterms:creator <https://orcid.org/0000-0001-6595-0902> <https://orcid.org/0000-0002-9881-1017>)
-AnnotationAssertion(rdfs:label <https://orcid.org/0000-0001-6595-0902> "John W. Judkins"@en)
-ClassAssertion(obo:NCBITaxon_9606 <https://orcid.org/0000-0001-6595-0902>)
 
 # Individual: <https://orcid.org/0000-0001-8553-9539> (Sarah Bost)
 
@@ -4710,53 +4692,12 @@ AnnotationAssertion(dcterms:creator <https://orcid.org/0000-0001-8553-9539> <htt
 AnnotationAssertion(rdfs:label <https://orcid.org/0000-0001-8553-9539> "Sarah Bost"@en)
 ClassAssertion(obo:NCBITaxon_9606 <https://orcid.org/0000-0001-8553-9539>)
 
-# Individual: <https://orcid.org/0000-0001-9189-9661> (Yongqun He)
-
-AnnotationAssertion(dcterms:created <https://orcid.org/0000-0001-9189-9661> "2026-12-30T20:49:35Z"^^xsd:dateTime)
-AnnotationAssertion(dcterms:creator <https://orcid.org/0000-0001-9189-9661> <https://orcid.org/0000-0002-9881-1017>)
-AnnotationAssertion(rdfs:label <https://orcid.org/0000-0001-9189-9661> "Yongqun He"@en)
-ClassAssertion(obo:NCBITaxon_9606 <https://orcid.org/0000-0001-9189-9661>)
-
-# Individual: <https://orcid.org/0000-0001-9625-1899> (William D Duncan)
-
-AnnotationAssertion(dcterms:created <https://orcid.org/0000-0001-9625-1899> "2026-12-30T20:10:56Z"^^xsd:dateTime)
-AnnotationAssertion(dcterms:creator <https://orcid.org/0000-0001-9625-1899> <https://orcid.org/0000-0002-9881-1017>)
-AnnotationAssertion(rdfs:label <https://orcid.org/0000-0001-9625-1899> "William D. Duncan"@en)
-ClassAssertion(obo:NCBITaxon_9606 <https://orcid.org/0000-0001-9625-1899>)
-
-# Individual: <https://orcid.org/0000-0002-1118-1738> (John Beverley)
-
-AnnotationAssertion(dcterms:created <https://orcid.org/0000-0002-1118-1738> "2026-12-30T19:45:07Z"^^xsd:dateTime)
-AnnotationAssertion(dcterms:creator <https://orcid.org/0000-0002-1118-1738> <https://orcid.org/0000-0002-9881-1017>)
-AnnotationAssertion(rdfs:label <https://orcid.org/0000-0002-1118-1738> "John Beverley"@en)
-ClassAssertion(obo:NCBITaxon_9606 <https://orcid.org/0000-0002-1118-1738>)
-
-# Individual: <https://orcid.org/0000-0002-1604-3078> (Alan Ruttenberg)
-
-AnnotationAssertion(dcterms:created <https://orcid.org/0000-0002-1604-3078> "2026-12-30T20:22:11Z"^^xsd:dateTime)
-AnnotationAssertion(dcterms:creator <https://orcid.org/0000-0002-1604-3078> <https://orcid.org/0000-0002-9881-1017>)
-AnnotationAssertion(rdfs:label <https://orcid.org/0000-0002-1604-3078> "Alan Ruttenberg"@en)
-ClassAssertion(obo:NCBITaxon_9606 <https://orcid.org/0000-0002-1604-3078>)
-
-# Individual: <https://orcid.org/0000-0002-1795-5570> (Amanda Hicks)
-
-AnnotationAssertion(dcterms:created <https://orcid.org/0000-0002-1795-5570> "2026-12-30T19:58:22Z"^^xsd:dateTime)
-AnnotationAssertion(dcterms:creator <https://orcid.org/0000-0002-1795-5570> <https://orcid.org/0000-0002-9881-1017>)
-AnnotationAssertion(Annotation(dcterms:source <https://www.wikidata.org/wiki/Q110848989>) rdfs:label <https://orcid.org/0000-0002-1795-5570> "Amanda Hicks"@en)
-ClassAssertion(obo:NCBITaxon_9606 <https://orcid.org/0000-0002-1795-5570>)
-
 # Individual: <https://orcid.org/0000-0002-2238-5429> (Jiang Bian)
 
 AnnotationAssertion(dcterms:created <https://orcid.org/0000-0002-2238-5429> "2026-12-30T20:05:16Z"^^xsd:dateTime)
-AnnotationAssertion(dcterms:creator <https://orcid.org/0000-0002-2238-5429> <https://orcid.org/0000-0002-9881-1017>)
-AnnotationAssertion(rdfs:label <https://orcid.org/0000-0002-2238-5429> "Jiang Bian"@en)
-ClassAssertion(obo:NCBITaxon_9606 <https://orcid.org/0000-0002-2238-5429>)
 
 # Individual: <https://orcid.org/0000-0002-2999-0103> (Jie Zheng)
 
-AnnotationAssertion(dcterms:created <https://orcid.org/0000-0002-2999-0103> "2026-12-30T19:47:00Z"^^xsd:dateTime)
-AnnotationAssertion(dcterms:creator <https://orcid.org/0000-0002-2999-0103> <https://orcid.org/0000-0002-9881-1017>)
-AnnotationAssertion(rdfs:label <https://orcid.org/0000-0002-2999-0103> "Jie Zheng"@en)
 ClassAssertion(obo:NCBITaxon_9606 <https://orcid.org/0000-0002-2999-0103>)
 
 # Individual: <https://orcid.org/0000-0002-5039-2052> (Colbie Reed)
@@ -4766,47 +4707,18 @@ AnnotationAssertion(dcterms:creator <https://orcid.org/0000-0002-5039-2052> <htt
 AnnotationAssertion(rdfs:label <https://orcid.org/0000-0002-5039-2052> "Colbie Reed"@en)
 ClassAssertion(obo:NCBITaxon_9606 <https://orcid.org/0000-0002-5039-2052>)
 
-# Individual: <https://orcid.org/0000-0002-5714-991X> (Christian J Stoeckert)
-
-AnnotationAssertion(dcterms:created <https://orcid.org/0000-0002-5714-991X> "2026-12-30T20:06:48Z"^^xsd:dateTime)
-AnnotationAssertion(dcterms:creator <https://orcid.org/0000-0002-5714-991X> <https://orcid.org/0000-0002-9881-1017>)
-AnnotationAssertion(rdfs:label <https://orcid.org/0000-0002-5714-991X> "Christian Stoeckert"@en)
-ClassAssertion(obo:NCBITaxon_9606 <https://orcid.org/0000-0002-5714-991X>)
-
-# Individual: <https://orcid.org/0000-0002-8391-7353> (Jobst Landgrebe)
-
-AnnotationAssertion(dcterms:created <https://orcid.org/0000-0002-8391-7353> "2026-12-30T20:47:44Z"^^xsd:dateTime)
-AnnotationAssertion(dcterms:creator <https://orcid.org/0000-0002-8391-7353> <https://orcid.org/0000-0002-9881-1017>)
-AnnotationAssertion(rdfs:label <https://orcid.org/0000-0002-8391-7353> "Jobst Landgrebe"@en)
-ClassAssertion(obo:NCBITaxon_9606 <https://orcid.org/0000-0002-8391-7353>)
-
-# Individual: <https://orcid.org/0000-0002-8844-9165> (Damion Dooley)
-
-AnnotationAssertion(dcterms:created <https://orcid.org/0000-0002-8844-9165> "2026-12-30T20:58:06Z"^^xsd:dateTime)
-AnnotationAssertion(dcterms:creator <https://orcid.org/0000-0002-8844-9165> <https://orcid.org/0000-0002-9881-1017>)
-AnnotationAssertion(rdfs:label <https://orcid.org/0000-0002-8844-9165> "Damion Dooley"@en)
-ClassAssertion(obo:NCBITaxon_9606 <https://orcid.org/0000-0002-8844-9165>)
-
-# Individual: <https://orcid.org/0000-0002-9881-1017> (William R. Hogan)
+# Individual: <https://orcid.org/0000-0002-9881-1017> (William Hogan)
 
 AnnotationAssertion(rdfs:label <https://orcid.org/0000-0002-9881-1017> "William R. Hogan"@en)
-ClassAssertion(obo:NCBITaxon_9606 <https://orcid.org/0000-0002-9881-1017>)
 
 # Individual: <https://orcid.org/0000-0003-1384-116X> (Barry Smith)
 
 AnnotationAssertion(dcterms:created <https://orcid.org/0000-0003-1384-116X> "2026-12-30T20:26:33Z"^^xsd:dateTime)
-AnnotationAssertion(dcterms:creator <https://orcid.org/0000-0003-1384-116X> <https://orcid.org/0000-0002-9881-1017>)
-AnnotationAssertion(rdfs:label <https://orcid.org/0000-0003-1384-116X> "Barry Smith"@en)
-ClassAssertion(obo:NCBITaxon_9606 <https://orcid.org/0000-0003-1384-116X>)
 
-# Individual: <https://orcid.org/0000-0003-1834-3856> (Mathias Brochhausen)
+# Individual: <https://orcid.org/0000-0003-4585-0888> (Hansi Zhang)
 
-AnnotationAssertion(rdfs:label <https://orcid.org/0000-0003-1834-3856> "Mathias Brochhausen"@en)
-ClassAssertion(obo:NCBITaxon_9606 <https://orcid.org/0000-0003-1834-3856>)
-
-# Individual: <https://orcid.org/0000-0003-1909-9269> (S. Clint Dowland)
-
-ClassAssertion(obo:NCBITaxon_9606 <https://orcid.org/0000-0003-1909-9269>)
+AnnotationAssertion(dcterms:created <https://orcid.org/0000-0003-4585-0888> "2026-12-30T19:53:25Z"^^xsd:dateTime)
+AnnotationAssertion(dcterms:creator <https://orcid.org/0000-0003-4585-0888> <https://orcid.org/0000-0002-9881-1017>)
 
 # Individual: <https://orcid.org/0009-0008-5544-3905> (Renuka Vepachedu)
 

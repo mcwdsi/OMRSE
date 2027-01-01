@@ -12,9 +12,9 @@ Prefix(oboInOwl:=<http://www.geneontology.org/formats/oboInOwl#>)
 
 
 Ontology(<http://purl.obolibrary.org/obo/omrse/imports/bfo_import.owl>
-<http://purl.obolibrary.org/obo/omrse/releases/2026-09-03/imports/bfo_import.owl>
+<http://purl.obolibrary.org/obo/omrse/releases/2026-12-30/imports/bfo_import.owl>
 Annotation(zdc:source <http://purl.obolibrary.org/obo/bfo/2019-08-26/bfo.owl>)
-Annotation(owl:versionInfo "2026-09-03")
+Annotation(owl:versionInfo "2026-12-30")
 
 Declaration(Class(obo:BFO_0000001))
 Declaration(Class(obo:BFO_0000002))
@@ -48,7 +48,6 @@ Declaration(AnnotationProperty(obo:IAO_0000119))
 Declaration(AnnotationProperty(obo:IAO_0000232))
 Declaration(AnnotationProperty(obo:IAO_0000412))
 Declaration(AnnotationProperty(obo:IAO_0000600))
-Declaration(AnnotationProperty(zdc:contributor))
 Declaration(AnnotationProperty(zdc:source))
 Declaration(AnnotationProperty(dcterms:license))
 ############################

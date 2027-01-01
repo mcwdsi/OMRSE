@@ -18,7 +18,7 @@
 
 
 # Fingerprint of the configuration file when this Makefile was last generated
-CONFIG_HASH               = eeb035ba2d6fe33a249920868bc548b1b2a07018cabf2ac830cef83d85c04d67
+CONFIG_HASH               = 950f880b3817698932e5e48a80d897b29069e9f63c62eb81752575e117b6df63
 
 # ----------------------------------------
 # Common variables
@@ -306,7 +306,7 @@ endif
 # Imports
 # ----------------------------------------
 
-IMPORTS = ro ogms obi apollo_sv obib go oae pco bfo ncbitaxon oostt omo iao d-acts geo mf occo bcio
+IMPORTS = ro ogms obi apollo_sv obib go oae pco bfo ncbitaxon oostt omo iao d-acts geo mf occo bcio orcidio
 
 # Mirrors
 # ----------------------------------------
@@ -586,6 +586,21 @@ $(MIRRORDIR)/bcio.owl: download-mirror-bcio
 	fi
 .PRECIOUS: $(MIRRORDIR)/bcio.owl
 
+## ONTOLOGY: orcidio
+.PHONY: download-mirror-orcidio
+download-mirror-orcidio: | $(TMPDIR)
+	odk-helper download --output $(TMPDIR)/$@.owl \
+	                    --reference $(MIRRORDIR)/orcidio.owl \
+	                    --max-retry 4 \
+	                    https://w3id.org/orcidio/orcidio.owl
+
+$(MIRRORDIR)/orcidio.owl: download-mirror-orcidio
+	@if [ -f $(TMPDIR)/download-mirror-orcidio.owl ]; then \
+	        $(ROBOT) convert --input $(TMPDIR)/download-mirror-orcidio.owl \
+	                         --format ofn --output $@ ; \
+	fi
+.PRECIOUS: $(MIRRORDIR)/orcidio.owl
+
 endif # MIR=true
 
 # Imports seeding system
@@ -636,7 +651,8 @@ IMPORT_ROOTS          = $(IMPORTDIR)/ro_import \
                         $(IMPORTDIR)/geo_import \
                         $(IMPORTDIR)/mf_import \
                         $(IMPORTDIR)/occo_import \
-                        $(IMPORTDIR)/bcio_import
+                        $(IMPORTDIR)/bcio_import \
+                        $(IMPORTDIR)/orcidio_import
 IMPORT_FILES          = $(foreach r, $(IMPORT_ROOTS), $(r).owl)
 
 ifeq ($(IMP),true)
@@ -968,6 +984,20 @@ $(IMPORTDIR)/bcio_import.owl: $(MIRRORDIR)/bcio.owl
 	@echo "ERROR: You have configured bcio as a custom module;"
 	@echo "       This rule needs to be overwritten in omrse.Makefile!"
 	@false
+
+## Module for ontology: orcidio (orcidio)
+# By default, an ORCIDIO module is seeded from ORCID references in ALL
+# IRI-valued annotations in the ontology, regardless of the annotation
+# property. To seed only from annotations using specific properties,
+# override the following variable with the desired list of properties.
+ORCIDIO_PROPERTIES =
+
+$(IMPORTDIR)/orcidio_import.owl: $(SRCMERGED) $(MIRRORDIR)/orcidio.owl | all_robot_plugins
+	$(ROBOT) odk:extract-orcids --input $(SRCMERGED) \
+	                            --orcid-file $(MIRRORDIR)/orcidio.owl \
+	                            $(foreach p, $(ORCIDIO_PROPERTIES), --property $(p)) \
+	         $(ANNOTATE_CONVERT_FILE)
+
 
 endif # IMP=true
 

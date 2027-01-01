@@ -1,4 +1,5 @@
 Prefix(:=<http://purl.obolibrary.org/obo/omrse/imports/bcio_import.owl#>)
+Prefix(dc:=<http://purl.org/dc/elements/1.1/>)
 Prefix(obo:=<http://purl.obolibrary.org/obo/>)
 Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
 Prefix(rdf:=<http://www.w3.org/1999/02/22-rdf-syntax-ns#>)
@@ -11,6 +12,7 @@ Prefix(rdfa:=<http://www.w3.org/ns/rdfa#>)
 Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
 Prefix(skos:=<http://www.w3.org/2004/02/skos/core#>)
 Prefix(sssom:=<https://w3id.org/sssom/>)
+Prefix(terms:=<http://purl.org/dc/terms/>)
 Prefix(schema:=<https://schema.org/>)
 Prefix(dcterms:=<http://purl.org/dc/terms/>)
 Prefix(Property:=<https://www.wikidata.org/wiki/Property:>)
@@ -20,9 +22,9 @@ Prefix(owlready_ontology:=<http://www.lesfleursdunormal.fr/static/_downloads/owl
 
 
 Ontology(<http://purl.obolibrary.org/obo/omrse/imports/bcio_import.owl>
-<http://purl.obolibrary.org/obo/omrse/releases/2026-09-03/imports/bcio_import.owl>
-Annotation(zdc:source <http://humanbehaviourchange.org/ontology/bcio.owl/2026-08-06>)
-Annotation(owl:versionInfo "2026-09-03")
+<http://purl.obolibrary.org/obo/omrse/releases/2026-12-30/imports/bcio_import.owl>
+Annotation(zdc:source <http://humanbehaviourchange.org/ontology/bcio.owl/2026-11-10>)
+Annotation(owl:versionInfo "2026-12-30")
 
 Declaration(Class(<http://humanbehaviourchange.org/ontology/BCIO_010025>))
 Declaration(Class(<http://humanbehaviourchange.org/ontology/BCIO_010084>))
@@ -46,7 +48,6 @@ Declaration(Class(<http://humanbehaviourchange.org/ontology/BCIO_015084>))
 Declaration(Class(<http://humanbehaviourchange.org/ontology/BCIO_026022>))
 Declaration(Class(<http://humanbehaviourchange.org/ontology/BCIO_050300>))
 Declaration(Class(obo:BFO_0000020))
-Declaration(Class(obo:BFO_0000023))
 Declaration(Class(obo:OMRSE_00000062))
 Declaration(AnnotationProperty(obo:IAO_0000112))
 Declaration(AnnotationProperty(obo:IAO_0000114))
@@ -67,19 +68,17 @@ AnnotationAssertion(obo:IAO_0000114 <http://humanbehaviourchange.org/ontology/BC
 AnnotationAssertion(obo:IAO_0000115 <http://humanbehaviourchange.org/ontology/BCIO_010025> "A professional that teaches the theory and practice of one or more disciplines at different educational levels.")
 AnnotationAssertion(obo:IAO_0000119 <http://humanbehaviourchange.org/ontology/BCIO_010025> "International Standard Classification of Occupations (ISCO)")
 AnnotationAssertion(rdfs:label <http://humanbehaviourchange.org/ontology/BCIO_010025> "teaching professional")
-SubClassOf(<http://humanbehaviourchange.org/ontology/BCIO_010025> obo:BFO_0000023)
 
 # Class: <http://humanbehaviourchange.org/ontology/BCIO_010084> (student or trainee role)
 
 AnnotationAssertion(obo:IAO_0000114 <http://humanbehaviourchange.org/ontology/BCIO_010084> "Published")
-AnnotationAssertion(obo:IAO_0000115 <http://humanbehaviourchange.org/ontology/BCIO_010084> "A role which inheres in a person and is realised by being enrolled in an educational institution or a formal programme of professional training.")
+AnnotationAssertion(obo:IAO_0000115 <http://humanbehaviourchange.org/ontology/BCIO_010084> "A personal role which inheres in a person and is realised by being enrolled in an educational institution or a formal programme of professional training.")
 AnnotationAssertion(rdfs:label <http://humanbehaviourchange.org/ontology/BCIO_010084> "student or trainee role")
-SubClassOf(<http://humanbehaviourchange.org/ontology/BCIO_010084> obo:BFO_0000023)
 
 # Class: <http://humanbehaviourchange.org/ontology/BCIO_010085> (informal education student role)
 
 AnnotationAssertion(obo:IAO_0000114 <http://humanbehaviourchange.org/ontology/BCIO_010085> "Published")
-AnnotationAssertion(obo:IAO_0000115 <http://humanbehaviourchange.org/ontology/BCIO_010085> "A student or trainee that is currently learning in a non-institutional setting.")
+AnnotationAssertion(obo:IAO_0000115 <http://humanbehaviourchange.org/ontology/BCIO_010085> "A student or trainee role that is currently learning in a non-institutional setting.")
 AnnotationAssertion(rdfs:label <http://humanbehaviourchange.org/ontology/BCIO_010085> "informal education student role")
 SubClassOf(<http://humanbehaviourchange.org/ontology/BCIO_010085> <http://humanbehaviourchange.org/ontology/BCIO_010084>)
 
